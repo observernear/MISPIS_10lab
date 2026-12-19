@@ -1,0 +1,33 @@
+@startuml
+left to right direction
+skinparam monochrome true
+skinparam shadowing false
+skinparam dpi 160
+skinparam defaultFontName Arial
+skinparam nodesep 18
+skinparam ranksep 48
+actor "Оператор" as op
+rectangle "Учёт в университете" {
+  usecase "Получить справку\nо факультете" as info
+  usecase "Просмотреть кафедры\nфакультета" as units
+  usecase "Просмотреть сотрудников\nкафедры ПиИТ" as staff
+  usecase "Зарегистрировать участие\nпреподавателя в проекте" as join
+  usecase "Просмотреть сведения о декане,\nпреподавателе и его курсе" as view
+  usecase "Указать название\nпроекта" as name
+  usecase "Завершить ввод\nбез регистрации" as cancel
+  usecase "Указать часы\nучастия" as hours
+  usecase "Исправить число\nчасов" as retry
+  usecase "Получить подтверждение\nс именем, проектом и часами" as receipt
+}
+op -- info
+op -- join
+info ..> units : <<include>>
+info ..> staff : <<include>>
+join ..> view : <<include>>
+join ..> name : <<include>>
+join ..> hours : <<include>>
+join ..> receipt : <<include>>
+name <.. cancel : <<extend>>\n[пустое название]
+hours <.. retry : <<extend>>\n[введено не целое число\nили число меньше 1]
+@enduml
+

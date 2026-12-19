@@ -1,0 +1,66 @@
+@startuml
+title Реверс-инжиниринг Java-классов • JDK 18
+caption javap -p   |   Конструкторы и методы классов. Подписи связей соответствуют полям.
+skinparam monochrome true
+skinparam dpi 150
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+hide empty members
+hide circle
+class AdministrativeEmployee {
++AdministrativeEmployee(int, String, String)
+}
+class Course {
++Course(int, String, float)
+}
+class Dean {
++Dean(int, String, String)
+}
+abstract class Employee {
++{static} synchronized int count()
+#{static} int check(int, String, Set<Institute>)
++Employee(int, String, String)
+}
+class Faculty {
++Faculty(String, Dean, List<Institute>)
+}
+class Institute {
++Institute(String, String)
+}
+class Lecturer {
+-{static} int checkCourses(int, Set<Course>)
++Lecturer(int, String, String, String, Set<Institute>, Set<Course>)
+}
+class Main {
++Main()
++{static} void main(String[])
+}
+class Participation {
+~Participation(ResearchAssociate, Project, int)
+}
+class Project {
++Project(String, LocalDate, LocalDate)
+}
+class ResearchAssociate {
++Participation join(Project, int)
++List<Participation> projects()
++ResearchAssociate(int, String, String, String, Set<Institute>)
+}
+class University {
++void validate(Set<ResearchAssociate>, Set<Course>, Set<Project>)
++University(String, List<Faculty>)
+}
+AdministrativeEmployee --|> Employee
+Dean --|> AdministrativeEmployee
+Faculty --> Dean : dean
+Faculty --> Institute : institutes
+Lecturer --|> ResearchAssociate
+Lecturer --> Course : courses
+Participation --> ResearchAssociate : researcher
+Participation --> Project : project
+ResearchAssociate --|> Employee
+ResearchAssociate --> Participation : work
+ResearchAssociate --> Project : work
+ResearchAssociate --> Institute : institutes
+University --> Faculty : faculties
+@enduml
