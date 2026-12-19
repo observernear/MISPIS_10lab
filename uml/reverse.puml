@@ -1,7 +1,32 @@
 @startuml
+skinparam backgroundColor #0D1117
+skinparam defaultFontColor #EDF4FF
+skinparam arrowColor #9CBFFF
+skinparam arrowFontColor #C7D9FF
+skinparam padding 3
+skinparam activityStartColor #62E3C0
+skinparam activityEndColor #62E3C0
+skinparam sequenceLifeLineBorderColor #86ADCF
+skinparam sequenceLifeLineBackgroundColor #498AB5
+skinparam classHeaderBackgroundColor #203956
+skinparam titleFontColor #78E7CE
+skinparam captionFontColor #CBD9EC
+skinparam classBackgroundColor #182639
+skinparam classBorderColor #68DCC5
+skinparam activityBackgroundColor #182639
+skinparam activityBorderColor #68DCC5
+skinparam activityDiamondBackgroundColor #182639
+skinparam activityDiamondBorderColor #68DCC5
+skinparam participantBackgroundColor #182639
+skinparam participantBorderColor #68DCC5
+skinparam actorBackgroundColor #182639
+skinparam actorBorderColor #68DCC5
+skinparam usecaseBackgroundColor #182639
+skinparam usecaseBorderColor #68DCC5
+skinparam rectangleBackgroundColor #182639
+skinparam rectangleBorderColor #68DCC5
 title Реверс-инжиниринг Java-классов • JDK 18
 caption javap -p   |   Конструкторы и методы классов. Подписи связей соответствуют полям.
-skinparam monochrome true
 skinparam dpi 150
 skinparam shadowing false
 skinparam classAttributeIconSize 0
@@ -64,3 +89,4 @@ ResearchAssociate --> Project : work
 ResearchAssociate --> Institute : institutes
 University --> Faculty : faculties
 @enduml
+

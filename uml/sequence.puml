@@ -1,10 +1,31 @@
 @startuml
-skinparam monochrome true
+skinparam backgroundColor #0D1117
+skinparam defaultFontColor #EDF4FF
+skinparam arrowColor #9CBFFF
+skinparam arrowFontColor #C7D9FF
+skinparam padding 3
+skinparam activityStartColor #62E3C0
+skinparam activityEndColor #62E3C0
+skinparam sequenceLifeLineBorderColor #86ADCF
+skinparam sequenceLifeLineBackgroundColor #498AB5
+skinparam classHeaderBackgroundColor #203956
+skinparam titleFontColor #78E7CE
+skinparam captionFontColor #CBD9EC
+skinparam classBackgroundColor #182639
+skinparam classBorderColor #68DCC5
+skinparam activityBackgroundColor #182639
+skinparam activityBorderColor #68DCC5
+skinparam activityDiamondBackgroundColor #182639
+skinparam activityDiamondBorderColor #68DCC5
+skinparam participantBackgroundColor #182639
+skinparam participantBorderColor #68DCC5
+skinparam actorBackgroundColor #182639
+skinparam actorBorderColor #68DCC5
+skinparam usecaseBackgroundColor #182639
+skinparam usecaseBorderColor #68DCC5
+skinparam rectangleBackgroundColor #182639
+skinparam rectangleBorderColor #68DCC5
 skinparam dpi 240
-skinparam backgroundColor white
-skinparam defaultFontColor black
-skinparam classBackgroundColor white
-skinparam classBorderColor black
 skinparam shadowing false
 actor Оператор as O
 participant Main as M
@@ -24,3 +45,4 @@ participant "university : University" as U
 M -> U : validate(staff, courses, projects)
 M --> O : Сотрудник, проект, часы
 @enduml
+

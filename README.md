@@ -28,3 +28,8 @@
 <img width="836" alt="Результат выполнения кода" src="docs/fkn-piit.png" />
 <p align="center"><b>Рисунок 6 — Результат выполнения кода</b></p>
 
+
+<br>
+
+<img width="836" alt="Сборка и тестирование" src="docs/build.png" />
+<p align="center"><b>Рисунок 7 — Сборка и тестирование</b></p>
